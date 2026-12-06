@@ -175,7 +175,8 @@ button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
 .pbtn{width:76px;height:76px;border-radius:50%;background:#ff5500;display:grid;place-items:center;margin:16px auto 8px;box-shadow:0 10px 30px #ff550066;text-decoration:none}
 .pbtn svg{width:34px;fill:#fff}
 .scn{font-size:13px;color:#ffb98a;padding:0 30px}
-.hb{position:absolute;bottom:0;left:50%;translate:-50%;z-index:41;width:180px;height:30px;display:none;place-items:center}.hb::before{content:"";width:136px;height:5px;border-radius:5px;background:#ffffffcc}
+.hm{display:flex;align-items:center;gap:2px;color:var(--g);font-size:16px;min-height:40px}.hm svg{width:22px;fill:currentColor}#sc .hm{color:#ff8a3d}#set .hm{color:#3ddc97}
+.hb{position:absolute;bottom:0;left:50%;translate:-50%;z-index:41;width:220px;height:34px;display:none;place-items:center}.shb .cmp{padding-bottom:max(36px,env(safe-area-inset-bottom))}.shb .setv,.shb .nlv,.shb .ndv,.shb #rows{padding-bottom:40px}#rows{overflow-y:auto;flex:1}.hb::before{content:"";width:136px;height:5px;border-radius:5px;background:#ffffffcc}
 .shb .hb{display:grid}
 .who{display:block;font-size:12.5px;font-weight:700;margin-bottom:1px;width:100%}
 .fw{display:block;font-size:12px;color:#ffffffaa;font-style:italic;margin-bottom:4px}
@@ -215,7 +216,7 @@ button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
 </section>
 
 <section class="scr app2" id="list">
- <div class="hd"><svg viewBox="0 0 24 24"><path d="M9 4h6l2 2h3v14H4V6h3zm3 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg><svg viewBox="0 0 24 24"><path d="M5 11h10l-4-4 1.4-1.4L19 12l-6.6 6.4L11 17l4-4H5z" transform="rotate(180 12 12)" opacity="0"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div>
+ <div class="hd"><button class="hm" data-home><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7-1.4-1.4L13.2 12 7.6 6.4z"/></svg>الرئيسية</button><svg viewBox="0 0 24 24"><path d="M9 4h6l2 2h3v14H4V6h3zm3 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg><svg viewBox="0 0 24 24"><path d="M5 11h10l-4-4 1.4-1.4L19 12l-6.6 6.4L11 17l4-4H5z" transform="rotate(180 12 12)" opacity="0"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div>
  <h1>الدردشات</h1>
  <div class="srch">بحث</div>
  <div class="chips"><span>الكل</span><span>غير مقروءة</span><span>المفضلة</span><span>المجموعات</span></div>
@@ -235,8 +236,8 @@ button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
  <p class="ln">الحياة تبدأ بخلية.. والتميّز يبدأ من هنا</p>
  <div class="info" id="info"></div>
  <a class="cta" id="cta" target="_blank" rel="noopener">تابعونا على انستقرام</a>
- <button class="again" id="wins" style="color:var(--g)">شوف إنجازاتنا</button>
- <button class="again" id="again">شاهد من البداية</button>
+ <button class="again" id="wins" style="color:var(--g)">شوفوا إنجازاتنا</button>
+ <button class="again" id="again">شوفوه من البداية</button>
  <a class="again" href="/">موقع النادي</a>
 </section>
 
@@ -247,6 +248,7 @@ button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
 </section>
 
 <section class="scr" id="set">
+ <div class="nb"><button class="hm" data-home><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7-1.4-1.4L13.2 12 7.6 6.4z"/></svg>الرئيسية</button></div>
  <div class="setv">
  <h1>الإعدادات</h1>
  <div class="me1"><span class="pf">ز</span><span><b>د. زهراء البقصمي</b><small>مشرفة نادي العلوم البيولوجية · جامعة الكويت</small></span></div>
@@ -257,14 +259,14 @@ button:focus-visible{outline:2px solid var(--g);outline-offset:3px}
 </section>
 
 <section class="scr" id="sc">
- <div class="nb"><span>SoundCloud</span><span>قيد التشغيل</span></div>
+ <div class="nb"><button class="hm" data-home><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7-1.4-1.4L13.2 12 7.6 6.4z"/></svg>الرئيسية</button><span>SoundCloud</span></div>
  <div class="cov"><svg viewBox="0 0 24 24"><path d="M7 3h10v2h4v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 16v2h3v3H8v-3h3v-2a5 5 0 0 1-3.4-3A5 5 0 0 1 3 8V5h4zm0 4H5v1a3 3 0 0 0 2 2.8zm10 0v3.8A3 3 0 0 0 19 8V7z"/></svg></div>
  <h2>The Winner Takes It All</h2>
  <div class="art">ABBA</div>
  <div class="pl" id="pl"><div class="wave" id="wave"></div></div>
  <div class="tms"><span id="sct">0:00</span><span>4:55</span></div>
  <a class="pbtn" id="play" href="https://soundcloud.com/search?q=ABBA%20The%20Winner%20Takes%20It%20All" target="_blank" rel="noopener" aria-label="تشغيل على SoundCloud"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></a>
- <p class="scn">اضغط تشغيل وتفتح لك الأغنية على SoundCloud</p>
+ <p class="scn">اضغط تشغيل وبتفتح لك الأغنية على SoundCloud</p>
 </section>
 
 <button class="hb" id="hb" aria-label="الشاشة الرئيسية"></button>
@@ -329,13 +331,14 @@ $('dock').innerHTML=[['الكاميرا',I.cam,'#3a4a50'],['الرسائل',I.ms
 const ROUTE={'الدردشات':()=>openList(),'الرسائل':()=>openList(),'الهاتف':()=>ring(),'الملاحظات':()=>openNotes(),'الإعدادات':()=>go('set'),'SoundCloud':()=>go('sc'),'الجائزة':()=>final(),'المختبر':()=>openNote('biolab'),'DNA':()=>openNote('biolab'),'المجهر':()=>openNote('labs'),'الخلايا':()=>openNote('labs'),'الأبحاث':()=>openNote('study'),'التقويم':()=>openNote('green'),'الكاميرا':()=>toast('الكاميرا محجوزة.. لصورة التتويج 📸')};
 document.querySelectorAll('#home .app').forEach(b=>b.onclick=()=>{clear();ROUTE[b.dataset.a]()});
 const go=id=>{show(id);$('ph').classList.toggle('shb',!['lock','home','call'].includes(id));$('ph').classList.toggle('nologo',!['lock','home'].includes(id))};
-$('hb').onclick=()=>{clear();go('home')};
+const home=()=>{clear();go('home')};$('hb').onclick=home;document.querySelectorAll('[data-home]').forEach(b=>b.onclick=home);
+let by=null;$('ph').addEventListener('pointerdown',e=>{const r=$('ph').getBoundingClientRect();by=$('ph').classList.contains('shb')&&e.clientY>r.bottom-60?e.clientY:null});$('ph').addEventListener('pointerup',e=>{if(by!==null&&by-e.clientY>40)home();by=null});
 /* notes */
 const N=[
- {id:'award',pin:1,t:'ليش نستاهل جائزة التميّز؟',d:'اليوم',b:[['p','لأننا ما وقفنا عند فعالية وحدة. سنة كاملة نشتغل للطالب داخل القاعة وبرّاها.'],['n','فعاليات على أرض كلية العلوم'],['n','منصة رقمية يستفيد منها كل طالب أحياء: biosci-ku.com'],['n','مختبرات افتراضية تخلّي التجربة بيد كل طالب'],['n','دعم أكاديمي: مراجعات، شرح مواد، ومرشدون'],['n','عائلة نادي تكبر كل سنة'],['h','موعدنا'],['kv',[['التاريخ','7 ديسمبر 2026'],['الوقت','من 10 إلى 3'],['المكان','كلية العلوم الإدارية']]],['p','والحين.. دوركم تدعمونا.']]},
+ {id:'award',pin:1,t:'ليش نستاهل جائزة التميّز؟',d:'اليوم',b:[['p','لأننا ما وقفنا عند فعالية وحدة. سنة كاملة واحنا نشتغل حق الطالب داخل القاعة وبرّاها.'],['n','فعاليات على أرض كلية العلوم'],['n','منصة رقمية يستفيد منها كل طالب أحياء: biosci-ku.com'],['n','مختبرات افتراضية تخلّي التجربة بيد كل طالب'],['n','دعم أكاديمي: مراجعات، شرح مواد، ومرشدون'],['n','عائلة نادي تكبر كل سنة'],['h','موعدنا'],['kv',[['التاريخ','7 ديسمبر 2026'],['الوقت','من 10 إلى 3'],['المكان','كلية العلوم الإدارية']]],['p','والحين.. دوركم تدعمونا 🤍']]},
  {id:'wins',pin:1,t:'سجل إنجازات النادي',d:'منذ ٣١ د',b:[['p','كل اللي سويناه بمكان واحد، نحدّثه أول بأول.'],['h','فعاليات'],['c','Green Day: يوم كامل عن النبات والتنوع الحيوي'],['h','منصة النادي'],['c','10 مختبرات افتراضية ثلاثية الأبعاد'],['c','BioLab: مختبر بيولوجيا جزيئية ثلاثي الأبعاد'],['c','مراجعات دراسية وشرح مواد'],['c','دليل التخصصات: 5 رئيسية و8 مساندة'],['c','صفحة المرشدين'],['c','ألعاب علمية'],['c','اسأل النادي'],['c','صفحة المبدعين'],['h','الجاي'],['o','جائزة التميّز للأندية المهنية'],['o','رحلات ميدانية لمراكز الأبحاث والمختبرات الطبية'],['o','ندوات عن الفرص الوظيفية مع الجهات الرسمية']]},
  {id:'green',t:'Green Day',d:'28 أكتوبر 2026',b:[['p','من بذرةٍ صغيرة تبدأ حكايةٌ كبيرة. يوم قرّبنا فيه الطلبة من عالم النباتات والتنوع الحيوي.'],['kv',[['التاريخ','28 أكتوبر 2026'],['الوقت','11 صباحًا – 2 ظهرًا'],['المكان','الساحة الخارجية لكلية العلوم']]],['h','المحاور'],['n','كيف تصنع النباتات الأكسجين؟ رحلة الضوء داخل الورقة'],['n','التنوّع الحيوي من حولنا: ليش كل كائن حي مهم؟'],['n','خطوات بسيطة لبيئة أنظف'],['a','صفحة الدعوة','/green-day/']]},
- {id:'labs',t:'المختبرات الافتراضية',d:'2026',b:[['p','عشر مختبرات ثلاثية الأبعاد. كل مختبر فيه طاولة تشتغل عليها بنفسك، بروتوكول يصحّح خطواتك، نتائج ورسوم بيانية، اختبار، وشهادة إتمام.'],['h','وش فيها؟'],['n','Microbiology: عزل البكتيريا ومنحنى النمو'],['n','Molecular: استخلاص DNA وPCR والجل'],['n','Plant: البناء الضوئي والنتح'],['n','Animal: المجهر والأنسجة والخاصية الأسموزية'],['a','جرّب المختبرات','/labs.html']]},
+ {id:'labs',t:'المختبرات الافتراضية',d:'2026',b:[['p','عشر مختبرات ثلاثية الأبعاد. كل مختبر فيه طاولة تشتغل عليها بنفسك، بروتوكول يصحّح خطواتك، نتائج ورسوم بيانية، اختبار، وشهادة إتمام.'],['h','شنو فيها؟'],['n','Microbiology: عزل البكتيريا ومنحنى النمو'],['n','Molecular: استخلاص DNA وPCR والجل'],['n','Plant: البناء الضوئي والنتح'],['n','Animal: المجهر والأنسجة والخاصية الأسموزية'],['a','جرّب المختبرات','/labs.html']]},
  {id:'biolab',t:'BioLab',d:'2026',b:[['p','مختبر بيولوجيا جزيئية ثلاثي الأبعاد، تسوّي فيه التجربة بيدك ومعك مدرّس يشرح كل خطوة.'],['c','استخلص DNA من الفراولة'],['c','جهّز تفاعل PCR'],['c','شغّل الثيرموسايكلر'],['c','حمّل الجل وشوف الباندات'],['kv',[['النسخة السريعة','4 دقائق'],['النسخة الكاملة','33 خطوة'],['الأفضل على','الآيباد بالعرض']]],['a','افتح BioLab','/virtual-lab/']]},
  {id:'study',t:'الدعم الأكاديمي',d:'2026',b:[['p','محتوى علمي مبسّط وحديث، نحوّل المفاهيم المعقدة لمحتوى سهل وممتع.'],['h','التخصصات الرئيسية'],['n','البيولوجيا الجزيئية'],['n','الميكروبيولوجي'],['n','بيولوجيا النبات'],['n','بيولوجيا الحيوان'],['n','الكيمياء الحيوية'],['h','بالموقع'],['c','المراجعات'],['c','شرح المواد'],['c','المرشدون'],['a','موقع النادي','/']]}
 ];
@@ -360,8 +363,8 @@ const CH=[
  {n:'إدارة نادي البايو',c:'#1fa874',ic:I.grp,t:'الآن',u:3,p:'رئيس النادي: شكله اي!',story:true},
  {n:'لجنة جائزة التميّز',c:'#c9a227',ic:I.cup,t:ago(4),u:1,p:'📎 تقرير التقييم',m:[['th','','د. زهراء البقصمي، مساء الخير'],['th','','يسعدنا نبلغكم بترشيح نادي البايو لجائزة التميّز للأندية المهنية'],['th','','مرفق تقرير التقييم']]},
  {n:'رئيس النادي',c:'#2f7cf6',l:'ر',t:ago(9),u:1,p:'دكتورة شفتي القروب؟',m:[['th','','دكتورة شفتي القروب؟'],['th','','دقيت عليج بس ما رديتي 😅']]},
- {n:'أعضاء نادي البايو',c:'#7b5cf0',ic:I.grp,t:'أمس',p:'سارة: Green Day كان يجنن 🌱',m:[['th','سارة','Green Day كان يجنن 🌱'],['th','عبدالله','المختبرات الافتراضية صارت الكل يستخدمها'],['th','سارة','متى الفعالية الجاية؟']]},
- {n:'المختبر المركزي',c:'#e2557a',ic:I.flask,t:'أمس',p:'العينات جاهزة للفحص',m:[['th','','العينات جاهزة للفحص يا دكتورة'],['me','','ممتاز، اليوم نفحص أهم عيّنة 👀']]}
+ {n:'أعضاء نادي البايو',c:'#7b5cf0',ic:I.grp,t:'أمس',p:'سارة: Green Day كان يهبل 🌱',m:[['th','سارة','Green Day كان يهبل 🌱'],['th','عبدالله','المختبرات الافتراضية صار الكل يستخدمها'],['th','سارة','شنو الفعالية الياية؟']]},
+ {n:'المختبر المركزي',c:'#e2557a',ic:I.flask,t:'أمس',p:'العينات جاهزة للفحص',m:[['th','','العينات جاهزة للفحص يا دكتورة'],['me','','زين، اليوم بنفحص أهم عيّنة 👀']]}
 ];
 const pf=c=>`<span class="pf" style="background:${c.c}">${c.ic||c.l}</span>`;
 $('rows').innerHTML=CH.map((c,i)=>`<button class="row ${c.u?'un':''}" data-i="${i}">${pf(c)}<span class="rt"><div><b>${c.n}</b><small>${c.t}</small></div><div><p>${c.p}</p>${c.u?`<span class="ub">${c.u}</span>`:''}</div></span></button>`).join('');
@@ -372,7 +375,7 @@ const COL={'نائب الرئيس':'#ffb84d','رئيس النادي':'#5bc8ff','
 const add=(cls,txt,time,who)=>{const d=document.createElement('div');d.className='m '+cls;if(who){const w=document.createElement('span');w.className='who';w.style.color=COL[who]||'#9ff5d0';w.textContent=who;d.append(w)}const s=document.createElement('span');s.textContent=txt;const t=document.createElement('small');t.textContent=time;d.append(s,t);box.append(d);box.scrollTop=1e5};
 const day=t=>{const d=document.createElement('div');d.className='day';d.textContent=t;box.append(d)};
 const typing=(on,who)=>{const o=box.querySelector('.typ');if(o)o.remove();if(on){const d=document.createElement('div');d.className='typ';d.innerHTML='<i></i><i></i><i></i>';box.append(d);box.scrollTop=1e5}$('cst').textContent=on?(who||'')+' يكتب...':'نائب الرئيس، رئيس النادي، أنتِ'};
-const STORY=[['day','اليوم'],['th','صج اللي سمعته؟',6,'نائب الرئيس'],['th','بنترشح حق الجائزة؟',6,'نائب الرئيس'],['th','شكله اي!',5,'رئيس النادي'],['th','دكتورة تأكدين لنا؟ 👀',4,'نائب الرئيس'],['me','مو شكله..',1],['me','أكيد 🤍',1],['me','لجنة التميّز كلمتني قبل شوي، وهذا التقرير',1],['rep'],['th','الحمدلله!!!',0,'رئيس النادي'],['th','تعب سنة كاملة ما راح 🧬',0,'نائب الرئيس']];
+const STORY=[['day','اليوم'],['th','صج اللي سمعته؟',6,'نائب الرئيس'],['th','بنترشح حق الجائزة؟',6,'نائب الرئيس'],['th','شكله اي!',5,'رئيس النادي'],['th','دكتورة أكّدي لنا 👀',4,'نائب الرئيس'],['me','مو شكله..',1],['me','أكيد 🤍',1],['me','لجنة التميّز كلمتني قبل شوي، وهذا التقرير',1],['rep'],['th','الحمدلله!!!',0,'رئيس النادي'],['th','تعب سنة كاملة ما راح 🧬',0,'نائب الرئيس']];
 const report=()=>{const d=document.createElement('div');d.className='rep';d.innerHTML=`<header><span>تقرير مختبر · محوّلة</span>${I.flask}</header><dl><dt>العيّنة</dt><dd></dd><dt>الفحص</dt><dd>التميّز</dd><dt>المدة</dt><dd>سنة كاملة</dd><dt>النتيجة</dt><dd class="pos">إيجابي ✓</dd></dl><button>افتح النتيجة</button>`;d.querySelector('dd').textContent=CFG.club;d.querySelector('button').onclick=final;box.append(d);box.scrollTop=1e5};
 function openChat(i){clear();const c=CH[i];$('cpf').outerHTML=pf(c).replace('class="pf"','class="pf" id="cpf"');$('cnm').textContent=c.n;box.innerHTML='';go('chat');
  if(!c.story){$('cst').textContent='متصل الآن';day('اليوم');c.m.forEach(m=>add(m[0],m[2],ago(5),m[1]));return}
