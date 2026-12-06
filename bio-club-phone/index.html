@@ -231,7 +231,7 @@ const show=id=>{document.querySelectorAll('.scr').forEach(s=>s.classList.toggle(
 const T=[];const later=(f,ms)=>T.push(setTimeout(f,ms));const clear=()=>{T.forEach(clearTimeout);T.length=0};
 let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('in');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('in'),2600)};
 /* lock notifications */
-const NT=[[I.cup,'جائزة التميّز','تم ترشيح نادي البايو ضمن الأندية المهنية','الآن'],[I.tel,'مكالمة فائتة','المختبر المركزي','منذ ٩ د'],[I.tel,'مكالمة فائتة','د. المشرف','منذ ١٧ د'],[I.msg,'أعضاء نادي البايو','"شفتوا الخبر؟! 🧬"','منذ ٣١ د']];
+const NT=[[I.cup,'جائزة التميّز','تم ترشيح نادي البايو ضمن الأندية المهنية','الآن'],[I.tel,'مكالمة فائتة','المختبر المركزي','منذ ٩ د'],[I.tel,'مكالمة فائتة','د. زهراء البقصمي','منذ ١٧ د'],[I.msg,'أعضاء نادي البايو','"شفتوا الخبر؟! 🧬"','منذ ٣١ د']];
 $('nts').innerHTML=NT.map(n=>`<div class="nt"><span class="ic">${n[0]}</span><span><b>${n[1]}</b><span>${n[2]}</span></span><small>${n[3]}</small></div>`).join('');
 /* home */
 const APPS=[['المختبر',I.flask,'#1fa874'],['الخلايا',I.cell,'#e2557a'],['DNA',I.dna,'#2f7cf6'],['المجهر',I.mic,'#7b5cf0'],['الأبحاث',I.book,'#f39c12'],['الملاحظات',I.note,'#e9b92c'],['الإعدادات',I.gear,'#6b7f86'],['الجائزة',I.cup,'#c9a227']];
@@ -244,7 +244,7 @@ const CH=[
  {n:'لجنة التميّز',c:'#1fa874',ic:I.cup,t:'الآن',u:1,p:'📎 تقرير مختبر',story:true},
  {n:'أعضاء نادي البايو',c:'#2f7cf6',ic:I.grp,t:'11:46 م',u:12,p:'سارة: ترا الترشيح رسمي 🧬🔥',m:[['th','سارة','مبروك علينا يا جماعة!!'],['th','عبدالله','تعبنا مو شوية'],['me','','الحين وقت الحسم.. كلنا لازم نحضر'],['th','سارة','ترا الترشيح رسمي 🧬🔥']]},
  {n:'المختبر المركزي',c:'#7b5cf0',ic:I.flask,t:'أمس',p:'العينات جاهزة للفحص',m:[['th','','العينات جاهزة للفحص'],['me','','بنفحص أهم عيّنة اليوم 👀']]},
- {n:'د. المشرف',c:'#e2557a',l:'د',t:'أمس',p:'فخور فيكم.. استمروا',m:[['th','','وصلني خبر الترشيح'],['th','','فخور فيكم.. استمروا']]}
+ {n:'د. زهراء البقصمي',c:'#e2557a',l:'ز',t:'أمس',p:'فخورة فيكم.. استمروا',m:[['th','','وصلني خبر الترشيح'],['th','','فخورة فيكم.. استمروا']]}
 ];
 const pf=c=>`<span class="pf" style="background:${c.c}">${c.ic||c.l}</span>`;
 $('rows').innerHTML=CH.map((c,i)=>`<button class="row ${c.u?'un':''}" data-i="${i}">${pf(c)}<span class="rt"><div><b>${c.n}</b><small>${c.t}</small></div><div><p>${c.p}</p>${c.u?`<span class="ub">${c.u}</span>`:''}</div></span></button>`).join('');
